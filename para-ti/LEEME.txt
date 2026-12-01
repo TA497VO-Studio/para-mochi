@@ -1,0 +1,32 @@
+PARA TI ♥ — Instrucciones rápidas
+==================================
+
+1) PERSONALIZAR
+   - Abre index.html con el Bloc de notas (o VS Code).
+   - Hasta arriba está el bloque "EDITA SOLO ESTA PARTE": cambia nombre,
+     mensaje, fecha de la promesa (AAAA-MM-DD), textos de las fotos y mensaje final.
+   - Guarda.
+
+2) FOTOS
+   - Copia tus fotos a la carpeta "fotos" y nómbralas foto1.jpg, foto2.jpg, ...
+     (o cambia los nombres en la lista "fotos" del index.html).
+   - La captura de tu calendario va en fotos/calendario.jpg
+   - La canción va en fotos/cancion.mp3 (si no está, la página funciona igual, sin música)
+   - Respeta mayúsculas/minúsculas y extensión: "Foto1.JPG" no es lo mismo que "foto1.jpg"
+     una vez publicado en internet.
+   - Recomendado: fotos de menos de 1-2 MB cada una para que cargue rápido.
+
+3) PROBAR EN LA LAPTOP
+   - Doble clic en index.html → se abre en el navegador. No necesita instalar nada.
+
+4) PUBLICAR GRATIS (elige una)
+   a) Netlify Drop: entra a app.netlify.com/drop y arrastra la carpeta completa.
+      OJO: si no creas cuenta (gratis), el sitio se borra solo en poco tiempo.
+      Crea la cuenta y "reclama" el sitio para que se quede.
+   b) GitHub Pages: crea un repositorio, sube TODOS los archivos (index.html y la
+      carpeta fotos), y en Settings → Pages activa la rama "main".
+      OJO: en cuenta gratuita el repositorio debe ser PÚBLICO, así que tus fotos
+      y el mensaje quedan visibles para quien encuentre el repositorio.
+
+5) MÚSICA (opcional)
+   - Pon un archivo .mp3 en esta carpeta y escribe su nombre en  musica: "cancion.mp3"
